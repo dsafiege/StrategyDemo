@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59e0f9392c8ca6245bef2f64b802fd12, type: 3}
+  m_Name: powerPlant
+  m_EditorClassIdentifier: 
+  buildingName: Power Plant
+  type: 1
+  previewSprite: {fileID: -1708425621, guid: c8bb349e2e353f54cb878a9928126d14, type: 3}
+  buildingSize: {x: 3, y: 2}
+  wholeSize: {x: 3, y: 2}
+  hp: 50
+  soldiers: 

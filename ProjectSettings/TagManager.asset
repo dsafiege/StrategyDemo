@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - preview
+  - building
+  - up
+  - down
+  - counter
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Building
+  - Bubble
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Soldier
+  - Layer 2
+  - Layer 3
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: soldier
+    uniqueID: 4250941897
+    locked: 0
+  - name: building
+    uniqueID: 3458668555
+    locked: 0
+  - name: range
+    uniqueID: 650411459
+    locked: 0
+  - name: barrack
+    uniqueID: 2425651459
+    locked: 0
+  - name: ui
+    uniqueID: 4189426099
+    locked: 0
+  - name: bubble
+    uniqueID: 2905044243
+    locked: 0
+  - name: preview
+    uniqueID: 1447478895
+    locked: 0
